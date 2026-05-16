@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internee.pk | AI Interview Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <div class="badge">BETA v2.0</div>
+            <h1>AI Interview <span>Studio</span></h1>
+            <p>Generate high-fidelity technical assessment questions in seconds.</p>
+        </header>
+
+        <section class="config-panel">
+            <div class="input-group">
+                <label>Target Role</label>
+                <select id="role-select">
+                    <option value="Python Developer">Python Developer</option>
+                    <option value="React Intern">React Intern</option>
+                    <option value="Data Scientist">Data Scientist</option>
+                    <option value="Backend Engineer">Backend Engineer</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Difficulty Level</label>
+                <div class="radio-group">
+                    <input type="radio" name="difficulty" value="Entry" id="entry" checked>
+                    <label for="entry">Entry</label>
+                    <input type="radio" name="difficulty" value="Intermediate" id="inter">
+                    <label for="inter">Intermediate</label>
+                    <input type="radio" name="difficulty" value="Expert" id="expert">
+                    <label for="expert">Expert</label>
+                </div>
+            </div>
+
+            <button id="generate-btn">Generate Assessment</button>
+        </section>
+
+        <section class="results-panel" id="results-panel" style="display: none;">
+            <div class="results-header">
+                <h2>Generated Assessment</h2>
+                <button class="btn-copy">Copy to Clipboard</button>
+            </div>
+            <div id="questions-container" class="questions-container">
+                <!-- Questions injected here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
